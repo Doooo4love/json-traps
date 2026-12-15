@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "json-traps"
+version = "0.1.0"
+description = "Scan JSON/JSONL for values that silently lose data or break stricter parsers"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+json-traps = "json_traps.cli:main"
+
+[tool.setuptools]
+packages = ["json_traps"]
